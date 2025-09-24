@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gaurav Gupta — Portfolio</title>
+  <meta name="description" content="Portfolio of Gaurav Gupta — web developer & student (BCA/MCA). HTML & CSS portfolio." />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#4f46e5; --muted:#9aa4b2; --glass: rgba(255,255,255,0.03);
+      --maxw:1000px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#071025);color:#e6eef8;line-height:1.5}
+    .container{max-width:var(--maxw);margin:36px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .avatar{
+      width:64px;
+      height:64px;
+      border-radius:50%; /* makes it circular */
+      object-fit:cover;
+      border:2px solid var(--accent);
+    }
+    h1{margin:0;font-size:1.6rem}
+    nav a{color:var(--muted);text-decoration:none;margin-left:14px;font-weight:600}
+
+    main{display:grid;grid-template-columns:1fr;gap:22px;margin-top:22px}
+    .card{background:var(--card);padding:22px;border-radius:14px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+
+    .hero{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+    .hero-left{flex:1}
+    .hero-right{width:240px}
+    .cta{display:inline-block;background:linear-gradient(90deg,var(--accent),#06b6d4);padding:10px 14px;border-radius:10px;color:white;text-decoration:none;font-weight:700}
+
+    .about p{color:var(--muted);margin-top:8px}
+
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    ul.skills{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}
+    ul.skills li{background:var(--glass);padding:6px 10px;border-radius:8px;color:var(--muted);font-weight:600}
+
+    .projects .project{display:block;padding:12px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);margin-bottom:12px;text-decoration:none;color:inherit}
+    .project h3{margin:0 0 6px 0}
+    .project p{margin:0;color:var(--muted)}
+
+    footer{margin-top:20px;color:var(--muted);font-size:0.9rem;text-align:center}
+
+    @media (max-width:800px){
+      .grid-2{grid-template-columns:1fr}
+      .hero-right{width:100%}
+      header{flex-direction:column;align-items:flex-start}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <!-- Profile photo -->
+        <img src="gauravphotos.jpg" alt="Gaurav Gupta" class="avatar">
+        <div>
+          <h1>Gaurav Gupta</h1>
+          <div style="color:var(--muted);font-weight:600">BCA • MCA (pursuing) • Web Developer</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="card hero" id="home">
+        <div class="hero-left">
+          <h2 style="margin:0 0 10px 0">Hi — I'm Gaurav. I build clean, responsive websites using HTML & CSS.</h2>
+          <p style="color:var(--muted);margin:0 0 16px 0">I am currently pursuing MCA and enjoy turning ideas into real code. I focus on accessible UI, responsive layout and simple, maintainable code.</p>
+          <a class="cta" href="https://github.com/Gauravgupta2005" target="_blank" rel="noopener">View my GitHub</a>
+          <a class="cta" style="background:transparent;border:1px solid rgba(255,255,255,0.06);margin-left:10px;color:var(--muted);font-weight:700" href="https://www.linkedin.com/in/gaurav-gupta-2131ba330/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <div class="hero-right">
+          <div style="padding:16px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);">
+            <strong>Quick facts</strong>
+            <ul style="color:var(--muted);padding-left:18px;margin-top:8px">
+              <li>Location: India</li>
+              <li>Available: Night study hours</li>
+              <li>Goal: Land a junior web dev role</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="card about" id="about">
+        <h2>About me</h2>
+        <p>I recently completed BCA and am pursuing MCA. I’m learning web development with a focus on HTML, CSS and fundamentals of JavaScript. I like writing clean code and building interfaces that are simple and useful.</p>
+        <p style="color:var(--muted);font-size:0.95rem;margin-top:12px">Replace this section with your resume summary or a short paragraph about education, internships, and career objectives. You can also link a PDF resume named <code>resume.pdf</code> in the same repo and update the <a href="#contact">Contact</a> section.</p>
+      </section>
+
+      <section class="card projects" id="projects">
+        <h2>Selected projects</h2>
+        <a class="project" href="#" target="_blank">
+          <h3>Portfolio Website (this site)</h3>
+          <p>Single-page responsive portfolio built with semantic HTML and modern CSS. Mobile-first design and simple animations.</p>
+        </a>
+        <a class="project" href="#" target="_blank">
+          <h3>Project: To-do App (HTML/CSS mockup)</h3>
+          <p>Static UI prototype for a to-do application. Focus on layout and accessibility.</p>
+        </a>
+        <p style="color:var(--muted);margin-top:10px">Tip: Replace project links with actual GitHub repo links or live pages (GitHub Pages) for each project.</p>
+      </section>
+
+      <section class="card" id="skills">
+        <h2>Skills</h2>
+        <ul class="skills">
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>Responsive Design</li>
+          <li>Flexbox & Grid</li>
+          <li>Git & GitHub</li>
+          <li>Basic JavaScript</li>
+        </ul>
+      </section>
+
+      <section class="card" id="contact">
+        <h2>Contact</h2>
+        <p style="color:var(--muted);margin:0 0 12px 0">I'm open to internships and junior web developer roles. You can reach me via LinkedIn or by adding an email link here.</p>
+        <p>
+          <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/gaurav-gupta-2131ba330/" target="_blank" rel="noopener">gaurav-gupta-2131ba330</a><br>
+          <strong>GitHub:</strong> <a href="https://github.com/Gauravgupta2005" target="_blank" rel="noopener">Gauravgupta2005</a>
+        </p>
+        <p style="color:var(--muted);font-size:0.9rem">Add your email here (e.g. <code>yourname@example.com</code>) or replace with a resume link: <code>&lt;a href="resume.pdf"&gt;Download resume&lt;/a&gt;</code></p>
+      </section>
+    </main>
+
+    <footer>
+      Built with ❤️ • Replace content with your real projects and resume. To publish, push this file to your GitHub repository named <code>gaurav-gupta-portfolio</code> and enable GitHub Pages.
+    </footer>
+  </div>
+</body>
+</html>
